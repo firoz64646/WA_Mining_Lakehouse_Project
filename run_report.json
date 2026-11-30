@@ -1,0 +1,13 @@
+{
+  "mining_input_rows": 16,
+  "silver_mining_rows": 32,
+  "withheld_values": 4,
+  "kev_rows": 9,
+  "variance_flags": 10,
+  "sha256": {
+    "mining.csv": "88a0eac2091c6351921213e6635ae9d21c84d704ec7905274354c8cbc366dc63",
+    "kev_excerpt.csv": "fbbc66b90d91b4b8f93b4e806b21831d7579e635d0685f0a89a411e23583f599"
+  },
+  "checks": "PASS",
+  "threshold_pct": 20
+}
