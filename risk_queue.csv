@@ -1,0 +1,6 @@
+finding_id,asset_id,lab_site,zone,asset_type,cve_id,kev_match,ransomware_flag,cisa_due_date,past_cisa_date,score,priority,next_action
+F04,A04,LAB-SOUTH,IT,Engineering workstation,CVE-2026-142748,Listed,Known,2026-12-12,0,77,High,Validate applicability; review vendor mitigation
+F06,A06,LAB-SOUTH,OT,Monitoring workstation,CVE-2026-52910,Listed,Unknown,2026-12-12,0,75,High,Validate with OT owner; plan safe change window
+F02,A02,LAB-NORTH,DMZ,Remote access gateway,CVE-2026-145717,Listed,Unknown,2026-12-12,0,72,High,Validate applicability; review vendor mitigation
+F01,A01,LAB-NORTH,IT,Identity server,CVE-2026-105519,Listed,Unknown,2026-12-13,0,65,Medium,Validate applicability; review vendor mitigation
+F03,A03,LAB-NORTH,OT,Historian,CVE-2026-52910,Listed,Unknown,2026-12-12,0,65,Medium,Validate with OT owner; plan safe change window

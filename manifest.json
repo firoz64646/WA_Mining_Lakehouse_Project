@@ -1,0 +1,36 @@
+{
+  "inputs": {
+    "commodity": {
+      "file": "wa_commodity_sales.csv",
+      "sha256": "c786982bd9ac4a43ce5d6ff1aa17128a53017fc5795a33a0a9e705de1bb9363b",
+      "rows": 12
+    },
+    "kev": {
+      "file": "kev_sample.csv",
+      "sha256": "4cd8d8a5292000010ce49aeb5be4ec6675e596b7ab22e2e51b69fc5d9b208652",
+      "rows": 8
+    },
+    "assets": {
+      "file": "assets.csv",
+      "sha256": "b52bdf7802c18ca97669b311ba09b76606e3353d67d7ffedfaffce6abacf88c1",
+      "rows": 6
+    },
+    "findings": {
+      "file": "findings.csv",
+      "sha256": "a6e57d2e2b69fe0c92cadc2604fbc2e47f68d9de38903e6db9d3f7362d9bf816",
+      "rows": 6
+    }
+  },
+  "metrics": {
+    "as_of": "2026-12-11",
+    "kev_scope": "bundled public extract",
+    "public_commodity_rows": 12,
+    "public_kev_rows": 8,
+    "synthetic_assets": 6,
+    "synthetic_events": 250,
+    "synthetic_alerts": 4,
+    "open_findings": 5,
+    "high_priority": 3
+  },
+  "generated_at_utc": "2026-12-11T06:46:28.770689+00:00"
+}

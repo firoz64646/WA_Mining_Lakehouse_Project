@@ -1,0 +1,13 @@
+test_bad_asset_reference_rejected (test_pipeline.PipelineTests.test_bad_asset_reference_rejected) ... ok
+test_deterministic_events (test_pipeline.PipelineTests.test_deterministic_events) ... ok
+test_duplicate_rejected (test_pipeline.PipelineTests.test_duplicate_rejected) ... ok
+test_end_to_end (test_pipeline.PipelineTests.test_end_to_end) ... ok
+test_expected_detection (test_pipeline.PipelineTests.test_expected_detection) ... ok
+test_missing_cve_not_equated_to_safe (test_pipeline.PipelineTests.test_missing_cve_not_equated_to_safe) ... ok
+test_no_false_burst_on_normal_logins (test_pipeline.PipelineTests.test_no_false_burst_on_normal_logins) ... ok
+test_rolling_window_across_clock_boundary (test_pipeline.PipelineTests.test_rolling_window_across_clock_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.042s
+
+OK

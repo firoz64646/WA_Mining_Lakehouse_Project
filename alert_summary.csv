@@ -1,0 +1,5 @@
+rule,severity,alert_count
+BACKUP_FAILURE,high,1
+FAILED_LOGIN_BURST,high,1
+PRIVILEGE_CHANGE,medium,1
+SUCCESS_AFTER_FAILURES,high,1

@@ -1,0 +1,7 @@
+asset_id,lab_site,zone,asset_type,criticality,remote_access,mfa,backup_verified
+A01,LAB-NORTH,IT,Identity server,5,1,1,1
+A02,LAB-NORTH,DMZ,Remote access gateway,4,1,0,1
+A03,LAB-NORTH,OT,Historian,5,0,0,1
+A04,LAB-SOUTH,IT,Engineering workstation,4,0,1,0
+A05,LAB-SOUTH,DMZ,Application server,3,1,1,1
+A06,LAB-SOUTH,OT,Monitoring workstation,5,0,0,0

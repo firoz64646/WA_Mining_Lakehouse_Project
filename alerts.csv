@@ -1,0 +1,5 @@
+rule,asset_id,user_id,timestamp_utc,severity,event_count
+FAILED_LOGIN_BURST,A02,lab-user-99,2026-12-10T18:02:00+00:00,high,5
+SUCCESS_AFTER_FAILURES,A02,lab-user-99,2026-12-10T18:04:00+00:00,high,8
+PRIVILEGE_CHANGE,A04,lab-user-04,2026-12-10T19:00:00+00:00,medium,1
+BACKUP_FAILURE,A06,lab-service,2026-12-10T20:00:00+00:00,high,1

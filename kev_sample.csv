@@ -1,0 +1,9 @@
+cveID,vendorProject,product,dateAdded,dueDate,knownRansomwareCampaignUse
+CVE-2026-136858,JetBrains,TeamCity,2026-12-10,2026-12-13,Unknown
+CVE-2026-147577,Fortinet,FortiAnalyzer and FortiManager,2026-12-10,2026-12-13,Unknown
+CVE-2026-0342,Palo Alto Networks,PAN-OS,2026-12-10,2026-12-24,Unknown
+CVE-2026-105519,Microsoft,Windows,2026-12-10,2026-12-13,Unknown
+CVE-2026-23871,Meta Platforms,WhatsApp,2026-12-09,2026-12-23,Unknown
+CVE-2026-52910,Linux,Kernel,2026-12-09,2026-12-12,Unknown
+CVE-2026-142748,Microsoft,.NET Framework,2026-12-09,2026-12-12,Known
+CVE-2026-145717,F5,BIG-IP APM,2026-12-09,2026-12-12,Unknown

@@ -1,0 +1,11 @@
+{
+  "as_of": "2026-12-11",
+  "kev_scope": "bundled public extract",
+  "public_commodity_rows": 12,
+  "public_kev_rows": 8,
+  "synthetic_assets": 6,
+  "synthetic_events": 250,
+  "synthetic_alerts": 4,
+  "open_findings": 5,
+  "high_priority": 3
+}
